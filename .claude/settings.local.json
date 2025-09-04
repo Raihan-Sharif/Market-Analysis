@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh repo create:*)",
+      "Bash(git lfs:*)",
+      "Bash(git lfs track:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Read(/D:\\Projects\\Personal\\Market-Analysis\\Data/**)",
+      "Read(/D:\\Projects\\Personal\\Market-Analysis\\Data/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
